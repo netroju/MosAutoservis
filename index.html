@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101114" />
+    <meta
+      name="description"
+      content="Профессиональное обслуживание автомобиля. Запишитесь на удобное время."
+    />
+    <title>Гараж — автосервис</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="На главную">
+        <span class="brand-mark" data-brand-mark>G</span>
+        <span class="brand-name" data-brand-name>гараж<span>.</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#about">О сервисе</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <a class="header-phone" data-phone-link href="tel:+74951234567">
+        <span class="status-dot"></span>
+        <span data-phone-display>+7 (495) 123-45-67</span>
+      </a>
+      <a class="button button-small button-light header-cta" href="#contacts">Записаться <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-image" role="img" aria-label="Автомобиль в современном автосервисе"></div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span data-city>АВТОСЕРВИС В МОСКВЕ</span></div>
+          <h1>Ваш автомобиль.<br /><span>Наша забота.</span></h1>
+          <p class="hero-copy">Честный сервис, понятные цены и внимание к каждой детали.</p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#services">Смотреть услуги <span aria-hidden="true">↓</span></a>
+            <a class="button button-glass" data-phone-link href="tel:+74951234567"><span class="button-play" aria-hidden="true">↗</span> Позвонить нам</a>
+          </div>
+          <div class="hero-note">
+            <span class="hero-note-icon" aria-hidden="true">✓</span>
+            <p><strong>Без лишних обещаний</strong><br /><span>только согласованные работы</span></p>
+            <div class="hero-rating"><span>↗</span> Честная цена <small>· до начала работ</small></div>
+          </div>
+        </div>
+        <div class="hero-index"><span>01</span><span class="index-rule"></span><span>04</span></div>
+      </section>
+
+      <section class="quick-facts" id="about" aria-label="Преимущества сервиса">
+        <div class="fact"><span class="fact-icon">✳</span><div><strong>С заботой о деталях</strong><span>Работаем аккуратно и по регламенту</span></div></div>
+        <div class="fact"><span class="fact-icon">◷</span><div><strong>Без долгого ожидания</strong><span>Подберём удобное время визита</span></div></div>
+        <div class="fact"><span class="fact-icon">↗</span><div><strong>Цена известна заранее</strong><span>Согласуем стоимость до начала работ</span></div></div>
+      </section>
+
+      <section class="services-section" id="services">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span>ПОНЯТНО И ПРОЗРАЧНО</div>
+            <h2>Популярные услуги<span class="heading-period">.</span></h2>
+          </div>
+          <p>Выберите нужное — мы позаботимся<br class="desktop-break" /> обо всём остальном.</p>
+        </div>
+
+        <div class="price-panel">
+          <div class="price-toolbar">
+            <div class="category-tabs" role="tablist" aria-label="Категории услуг" id="category-tabs"></div>
+            <label class="search-box">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input id="service-search" type="search" placeholder="Найти услугу" aria-label="Найти услугу" />
+              <kbd>/</kbd>
+            </label>
+          </div>
+          <div class="service-list" id="service-list" aria-live="polite"></div>
+          <div class="price-footer">
+            <p>Стоимость указана за работу. Итоговая цена зависит от марки и модели автомобиля.</p>
+            <a data-phone-link href="tel:+74951234567">Нужна консультация? <strong>Свяжитесь с нами <span aria-hidden="true">↗</span></strong></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="visit-banner" id="contacts">
+        <div class="visit-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span>МЫ УЖЕ ГОТОВЫ</div>
+          <h2>Хороший сервис<br />начинается с <span>разговора.</span></h2>
+          <p>Расскажите, что случилось с автомобилем. Подскажем, с чего начать.</p>
+          <a class="button button-accent" data-phone-link href="tel:+74951234567">Позвонить в сервис <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-card">
+          <div class="contact-card-top"><span class="contact-icon">⌖</span><span class="open-label">График работы</span></div>
+          <div class="contact-detail"><span>АДРЕС</span><strong data-address>Москва, ул. Автомобильная, 12</strong></div>
+          <div class="contact-detail"><span>ТЕЛЕФОН</span><a data-phone-link href="tel:+74951234567" data-phone-display>+7 (495) 123-45-67</a></div>
+          <div class="contact-detail"><span>РЕЖИМ РАБОТЫ</span><strong data-hours>Ежедневно, 09:00 — 21:00</strong></div>
+          <a class="map-link" data-map-link href="https://maps.google.com/?q=Москва" target="_blank" rel="noreferrer">Построить маршрут <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" data-brand-mark>G</span>
+        <span class="brand-name" data-brand-name>гараж<span>.</span></span>
+      </a>
+      <p>Заботимся о вашем автомобиле<br />с <span data-current-year>2026</span> года.</p>
+      <span class="copyright">© <span data-current-year>2026</span> <span data-brand-name>гараж</span>. Все права защищены.</span>
+      <a class="back-to-top" href="#home" aria-label="Наверх">↑</a>
+    </footer>
+
+    <a class="mobile-call" data-phone-link href="tel:+74951234567"><span aria-hidden="true">↗</span> Позвонить в сервис</a>
+  </body>
+</html>
